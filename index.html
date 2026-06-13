@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+        <ul id="In">
+            <li class="lii">LOGO</li>
+            <li class="lii">HOME</li>
+            <li class="lii">DESIGN</li>
+            <li class="lii">INFO</li>
+            <li class="lii">CONTACT</li>
+        </ul>
+    </div>
+    <button id="btn" onclick="pull()"><span id="arrow"><</span></button>
+
+    <div class="whole">
+        <div class="box" id="profile">
+            <label for="Last" id="Lname">Last Name:</label>
+            <input type="text" placeholder="Last Name" id="Last">
+            <label for="First" id="Fname">First Name:</label>
+            <input type="text" placeholder="First Name" id="First">
+            <label for="Mid" id="Mname">Middle Name:</label>
+            <input type="text" placeholder="Middle Name" id="Mid">
+            <label for="Birth" id="Bname">Birth Year:</label>
+            <input type="date" id="Birth">
+            <div id="space1"></div>
+            <button onclick="create()" id="create">Create</button>
+            <div id="space2"></div>
+        </div>
+        <div class="box" id="intro">
+            <ul id="boxbox">
+                <p>PARTICIPANTS</p>
+                <li id="fix">LAST FIRST MIDDLE BIRTHDATE AGE</li>
+            </ul>
+            <div id="delp">
+                <button id="del" onclick="deletes()">Delete</button>
+                <button id="upt" onclick="updates()">Update</button>
+            </div>
+        </div>
+        <div class="box" id="achivement">
+            <div id="ach">
+                <h3>Selected Participants</h3>
+            <p id="Lnames">Last Name:</p>
+            <p id="Fnames">First Name:</p>
+            <p id="Mnames">Middle Name:</p>
+            <p id="Births">Birth Date:</p>
+            <p id="Ages">Age:</p>
+            </div>
+            <div id="ag">
+                <h3>Pacticipants Ages</h3>
+                <p id="leg">Age 18+: </p>
+                <p id="ten">Age 12-18: </p>
+                <p id="kd">Age 12 below:</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

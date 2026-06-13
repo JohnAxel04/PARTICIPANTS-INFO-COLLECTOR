@@ -1,0 +1,225 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+}
+#main{
+    width: 20%;
+    background-color: grey;
+    height: 100vh;
+    transform:translateX(-270px);
+    transition: .3s ease;
+    position: absolute;
+}
+#In{
+    display: flex;
+    flex-direction: column;
+}
+.lii{
+    text-decoration: none;
+    list-style: none;
+    margin: 20px;
+    font-size: 23px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s ease-in;
+}
+.lii:hover{
+    color: hsl(0, 0%, 100%);
+}
+#btn{
+    z-index: 999;
+    position: absolute;
+    top: 270px;
+    left: -20px;
+    padding: 5px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+    font-size: 25px;
+    font-weight: 900;
+    transition: transform .3s ease;
+    cursor: pointer;
+}
+#arrow{
+    display: inline-block;
+    transform: rotate(180deg);
+}
+#btn:hover{
+    transform: scale(1.1);
+}
+#lii:first-child:hover{
+    transform: scale(1.1    );
+}
+.whole{
+    width: 100%;
+    height: 100vh;
+    background-color: hsl(0, 0%, 70%);
+    display: grid;
+    grid-template-areas: "ask ask result "
+                         "ask ask result "
+                         "some some some";
+    gap: 10px;
+    padding: 10px;
+}
+.box{
+    border: solid;
+}
+#profile{
+    grid-area: ask;
+    display: grid;
+    grid-template-areas: "Lname Linput Linput"
+                         "Fname Finput Finput"
+                         "Mname Minput Minput"
+                         "Bname Binput Binput"
+                         "space1 button space2";
+    gap: 10px;
+    grid-template-rows: repeat(5,50px);
+    padding: 30px;
+    border-radius: 10px;
+    border: none;
+    background-color: hsl(0, 0%, 50%);
+}
+#profile input{
+    width: 380px;
+    padding-left: 5px;
+    font-size: 20px;
+}
+label{
+    width: 180px;
+    font-size: 23px;
+    margin-top: 15px;
+    text-align: right;
+    color: hsl(0, 0%, 95%);
+    font-weight: 800;
+}
+#Lname{
+    grid-area: Lname;
+    
+}
+#Last{
+    grid-area: Linput;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+#Fname{
+    grid-area: Fname;
+}
+#First{
+    grid-area: Finput;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+#Mname{
+    grid-area: Mname;
+}
+#Mid{
+    grid-area: Minput;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+#Bname{
+    grid-area: Bname;
+}
+#Birth{
+    grid-area: Binput;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    width: 280px;
+    font-size: 17px;
+    padding: 5px;
+}
+#intro{
+    grid-area: result;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+    background-color: hsl(0, 0%, 51%);
+    border-radius: 10px;
+}
+#intro ul p{
+    font-size: 28px;
+    font-weight: 830;
+    margin-left: 36px;
+    color: hsl(0, 0%, 90%);
+
+}
+#intro ul li{
+    font-size: 22px;
+    margin-left: 36px;
+    margin-top: 10px;
+    color: hsl(0, 0%, 95%);
+}
+#achivement{
+    grid-area: some;
+    height: 30vh;
+    background-color: hsl(0, 0%, 42%);
+    border: none;
+    padding: 20px;
+    font-size: 20px;
+    color: hsl(0, 0%, 95%);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+#achivement #ach p{
+    margin-top: 7px;
+}
+#ag p{
+    margin-top: 5px;
+}
+#create{
+    grid-area: button;
+    border-radius: 10px;
+    border: none;
+    font-weight: 900;
+    font-size: 18px;
+    margin-top: 10px;
+    height: 50px;
+    color: hsl(0, 0%, 37%);
+}
+#create:active{
+    background-color: wheat;
+}
+#space1{
+    grid-area: space1;
+}
+#space2{
+    grid-area: space2;
+}
+#fix{
+    list-style: none;
+    margin: 0;
+}
+#boxbox{
+    overflow-x: auto;
+    height: 370px;
+    overflow-y: auto;
+}
+#delp{
+    display: flex;
+    justify-content: center;
+}
+#delp button{
+    width: 200px;
+    justify-content: center;
+    margin: 5px;
+    height: 35px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    color: hsl(0, 0%, 37%);
+    font-size: 17px;
+    font-weight: 880;
+}
+.selected{
+    background-color: pink;
+    font-size: 28px;
+}
